@@ -923,7 +923,15 @@ fun SettingsScreen(
                                         )
                                     }
                                 }
-                            }
+                            Text(
+    text = "Created by Kashinath A",
+    modifier = Modifier
+        .fillMaxWidth()
+        .padding(top = 12.dp),
+    style = MaterialTheme.typography.labelMedium,
+    color = MaterialTheme.colorScheme.onSurfaceVariant,
+    textAlign = TextAlign.Center,
+)
                         }
                     }
 
