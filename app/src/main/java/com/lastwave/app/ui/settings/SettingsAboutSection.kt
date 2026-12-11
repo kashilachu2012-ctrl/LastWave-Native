@@ -687,6 +687,15 @@ internal fun AboutCard(
                     )
                 }
             }
+ 
+                Spacer(Modifier.height(12.dp))
+                Text(
+                    text = "Created by Kashinath A",
+                    modifier = Modifier.fillMaxWidth(),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    textAlign = TextAlign.Center,
+                )
         }
     }
 }
