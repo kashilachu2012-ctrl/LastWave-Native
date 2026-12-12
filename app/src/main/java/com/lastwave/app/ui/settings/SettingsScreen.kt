@@ -934,6 +934,7 @@ fun SettingsScreen(
 )
                         }
                     }
+                    }
 
                     SettingsTab.CONNECTORS -> {
                         items(connectorSettingsTabs) { connector ->
